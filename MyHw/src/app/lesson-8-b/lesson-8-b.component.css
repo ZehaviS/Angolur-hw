@@ -1,0 +1,38 @@
+/* עיצוב CSS עבור קומפוננטת Angular עם שם Lesson8BComponent שמציגה נתונים פיננסיים כמו הכנסות, הוצאות, פרסום, לקוחות ומכירות. העיצוב צריך להיות מקצועי ונקי, עם צבעים מרגיעים ופונטים קריאים. השתמש ב-CSS מודרני כדי להבטיח שהקומפוננטה תיראה טוב על מכשירים שונים. */
+h3 {
+    font-family: Arial, sans-serif;
+    color: #2c3e50;
+    margin: 10px 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+th, td {
+    border: 1px solid #bdc3c7;
+    padding: 10px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+th {
+    background-color: #ecf0f1;
+    color: #34495e;
+}
+td {
+    background-color: #ffffff;
+    color: #2c3e50;
+}
+tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+tr:hover td {
+    background-color: #dfe6e9;
+}
+/* עיצוב רספונסיבי */
+@media (max-width: 600px) {
+    table, th, td {
+        font-size: 14px;
+    }
+}   
+/* סיום עיצוב קומפוננטת Lesson8BComponent */

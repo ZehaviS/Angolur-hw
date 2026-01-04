@@ -1,0 +1,226 @@
+/* קונטיינר כללי */
+.luxury-rent {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px;
+  background: linear-gradient(180deg, #0f2027, #203a43);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  direction: rtl;
+  color: #f1f1f1;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* כותרת */
+.luxury-rent h2 {
+  color: #f5d76e;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* רשימה */
+.luxury-rent ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.luxury-rent li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  opacity: 0; /* מתחילים בלתי נראים */
+  animation: fadeSlideIn 0.8s forwards;
+  transition: all 0.3s ease;
+}
+
+.luxury-rent li:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* שמות ומחירים */
+.luxury-rent .name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.luxury-rent .price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #d4af37;
+}
+
+.luxury-rent .price.premium {
+  color: #f5d76e;
+}
+
+/* אנימציה Fade + Slide */
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* עיכוב אנימציה לכל פריט */
+.luxury-rent li:nth-child(1) { animation-delay: 0.2s; }
+.luxury-rent li:nth-child(2) { animation-delay: 0.4s; }
+.luxury-rent li:nth-child(3) { animation-delay: 0.6s; }
+.luxury-rent li:nth-child(4) { animation-delay: 0.8s; }
+
+/* מובייל */
+@media (max-width: 600px) {
+  .luxury-rent {
+    margin: 30px 16px;
+    padding: 25px;
+  }
+
+  .luxury-rent li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+.luxury-rent {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px;
+  background: linear-gradient(180deg, #0f2027, #203a43);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  color: #f1f1f1;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+}
+
+/* כותרת */
+.luxury-rent h2 {
+  color: #f5d76e;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* רשימה */
+.luxury-rent ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.luxury-rent li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  opacity: 0;
+  animation: fadeSlideIn 0.8s forwards;
+  transition: all 0.3s ease;
+}
+
+.luxury-rent li:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* שמות ומחירים */
+.luxury-rent .name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.luxury-rent .price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #d4af37;
+}
+
+.luxury-rent .price.premium {
+  color: #f5d76e;
+}
+
+/* סטטוס מושלם / לא מושלם */
+.luxury-rent .status {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.luxury-rent .status.perfect {
+  background-color: rgba(84, 255, 159, 0.2);
+  color: #54ff9f;
+}
+
+.luxury-rent .status.not-perfect {
+  background-color: rgba(255, 84, 84, 0.2);
+  color: #ff5454;
+}
+
+/* כפתור פרימיום */
+.luxury-rent .details-btn {
+  background: linear-gradient(135deg, #d4af37, #f5d76e);
+  border: none;
+  color: #1a1a1a;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.luxury-rent .details-btn:hover {
+  background: linear-gradient(135deg, #f5d76e, #d4af37);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.5);
+}
+
+/* אנימציה Fade + Slide */
+@keyframes fadeSlideIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* עיכוב אנימציה לכל פריט */
+.luxury-rent li:nth-child(1) { animation-delay: 0.2s; }
+.luxury-rent li:nth-child(2) { animation-delay: 0.4s; }
+.luxury-rent li:nth-child(3) { animation-delay: 0.6s; }
+.luxury-rent li:nth-child(4) { animation-delay: 0.8s; }
+
+/* מובייל */
+@media (max-width: 600px) {
+  .luxury-rent li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+@media (max-width: 600px) {
+  .luxury-rent {
+    margin: 30px 16px;
+    padding: 25px;
+  }
+}

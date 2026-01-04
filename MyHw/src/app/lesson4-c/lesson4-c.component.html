@@ -1,0 +1,18 @@
+<div *ngFor="let product of ElectricalProducts"
+  [ngStyle]="{'background-color': 'aqua', 'margin': '50px', 'width': '180px', 'height': '200px', 'float': 'right', 'text-align': 'center'}">
+
+  <h1>{{ product.name }}</h1>
+  <h2>{{ product.description }}</h2>
+
+  <div
+    [ngStyle]="{'background-color':'red', 'margin': '50px', 'width': '100px', 'height': '20px', 'text-align': 'center'}">
+    Original Price: {{ product.price }}
+  </div>
+
+  <h3 *ngIf="calculateDiscountedPrice">Discounted Price: {{ calculateDiscountedPrice(product) }}</h3>
+</div>
+<div style="background-color: rgb(222, 219, 225);margin: 25px;">
+  {{ floorNumber(second/60)}} : {{second%60}}
+  <button (click)="start()">התחל</button>
+  <button (click)="end()">סיום</button>
+</div>

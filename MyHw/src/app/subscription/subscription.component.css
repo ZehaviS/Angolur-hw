@@ -1,0 +1,105 @@
+.subscription-form {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 40px;
+  background: linear-gradient(180deg, #0f2027, #203a43);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  color: #f1f1f1;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+}
+
+/* כותרת */
+.subscription-form h1 {
+  text-align: center;
+  color: #f5d76e;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* תוויות */
+.subscription-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #d4af37;
+}
+
+/* שדות קלט */
+.subscription-form input {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.subscription-form input:focus {
+  outline: none;
+  border-color: #f5d76e;
+  box-shadow: 0 0 8px rgba(245, 215, 110, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* כפתור פרימיום */
+.subscription-form button {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #d4af37, #f5d76e);
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subscription-form button:hover {
+  background: linear-gradient(135deg, #f5d76e, #d4af37);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(212, 175, 55, 0.5);
+}
+
+/* אנימציה כניסה */
+.subscription-form h1,
+.subscription-form label,
+.subscription-form input,
+.subscription-form button {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeSlideIn 0.8s forwards;
+}
+
+.subscription-form h1 { animation-delay: 0.2s; }
+.subscription-form label:nth-of-type(1),
+.subscription-form input:nth-of-type(1) { animation-delay: 0.4s; }
+.subscription-form label:nth-of-type(2),
+.subscription-form input:nth-of-type(2) { animation-delay: 0.6s; }
+.subscription-form label:nth-of-type(3),
+.subscription-form input:nth-of-type(3) { animation-delay: 0.8s; }
+.subscription-form button { animation-delay: 1s; }
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* מובייל */
+@media (max-width: 500px) {
+  .subscription-form {
+    margin: 30px 16px;
+    padding: 25px;
+  }
+}

@@ -1,0 +1,19 @@
+
+<form [formGroup]="inviteform">
+    <h1>הזמנת ביקור טכנאי</h1>
+
+    <input type="date" formControlName="date" placeholder="תאריך"><br>
+    <input type="text" formControlName="customerName" placeholder="שם לקוח"><br>
+    <input type="text" formControlName="address" placeholder="כתובת"><br>
+    <input type="text" formControlName="city" placeholder="עיר"><br>
+    <input type="tel" formControlName="phone" placeholder="טלפון"><br>
+    <select aria-placeholder="סיבת הביקור" formControlName="reason" (change)="IfIsNew()">
+        <option value="התקנת מוצר חדש">התקנת מוצר חדש</option>
+        <option value="תקלה בתקופת אחריות החברה">תקלה בתקופת אחריות החברה</option>
+        <option value="תקלה לאחר תקופת אחריות">תקלה לאחר תקופת אחריות</option>
+    </select><br>
+    <input type="number" formControlName="invoiceNumber" placeholder="מספר חשבונית"><br>
+    <textarea formControlName="description" placeholder="תיאור"></textarea><br>
+    <button (click)="onSubmit()">שלח</button>
+
+</form>

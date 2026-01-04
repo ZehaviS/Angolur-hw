@@ -1,0 +1,9 @@
+<h1>הציונים של תלמיד מס' 256</h1>
+<ul>
+    <li *ngFor="let sub of subjects" [ngClass]="{'pass': sub.grade >= 60, 'notPass': sub.grade < 60}">
+        {{ sub.name }} : {{ sub.grade }}%
+        <span *ngIf="sub.grade >= 60">עבר</span>
+        <span *ngIf="sub.grade < 60">לא עבר</span>
+    </li>
+</ul>
+<h2> ממוצע הציונים: {{sum/subjects.length}}</h2>

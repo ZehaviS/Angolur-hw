@@ -1,0 +1,19 @@
+
+    ul {
+        list-style-type: none;
+        padding: 0; 
+    }
+    li {
+        background-color: #f2f2f2;
+        margin: 5px 0;
+        padding: 10px;
+        border-radius: 5px;
+    }
+    li:nth-child(odd) {
+        background-color: #e6e6e6;
+    }
+    li:hover {
+        background-color: #d9d9d9;
+    }
+    
+

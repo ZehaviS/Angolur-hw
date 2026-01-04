@@ -1,0 +1,71 @@
+.luxury-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  padding: 18px 40px;
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  direction: rtl;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.luxury-nav .link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f1f1f1;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 12px;
+  transition: all 0.35s ease;
+  letter-spacing: 0.3px;
+}
+
+.luxury-nav .link i {
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+/* Hover */
+.luxury-nav .link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-3px);
+}
+
+/* Active */
+.luxury-nav .link.active {
+  background: linear-gradient(135deg, #d4af37, #f5d76e);
+  color: #1a1a1a;
+  font-weight: 600;
+  box-shadow: 0 6px 15px rgba(212, 175, 55, 0.45);
+}
+
+.luxury-nav .link.active i {
+  color: #1a1a1a;
+}
+
+/* פרימיום */
+.luxury-nav .link.highlight {
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  color: #f5d76e;
+}
+
+.luxury-nav .link.highlight:hover {
+  background: rgba(212, 175, 55, 0.15);
+}
+
+/* מובייל */
+@media (max-width: 900px) {
+  .luxury-nav {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .luxury-nav .link {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
