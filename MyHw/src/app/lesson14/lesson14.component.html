@@ -1,0 +1,20 @@
+<div class="lesson14">
+	<div *ngFor="let s of sections; let si = index" class="section">
+		<div class="header" (click)="toggleSection(si)">
+			{{ s.title }}
+			<span class="chev">{{ s.open ? '▾' : '▸' }}</span>
+		</div>
+
+		<div *ngIf="s.open" class="section-body">
+			<p class="selected-count">נבחרו {{ countSelected(s) }} פריטים</p>
+			<ul>
+				<li *ngFor="let item of s.items; let ii = index">
+					<label>
+						<input type="checkbox" [checked]="s.selected[ii]" (change)="onToggleItem(si, ii, $any($event.target).checked)">
+						{{ item }}
+					</label>
+				</li>
+			</ul>
+		</div>
+	</div>
+</div>
